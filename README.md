@@ -51,3 +51,11 @@ degit user/repo/some/directory
 - Does not create files in your home directory
 - Supports hosted GitLab instances
 - Progress bar
+
+
+---
+
+## future improvements
+- [ ] trim paths
+
+https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/#cargo-trim-paths-for-better-privacy-and-reproducibility
